@@ -1,0 +1,24 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+--find-links https://data.pyg.org/whl/torch-2.0.1+cu118.html
+requests
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+spconv-cu118
+torch-scatter
+numpy<2.0.0
+pandas
+scipy
+tqdm
+pyyaml
+munch
+plyfile
+six
+laspy[lazrs]>=2.5.1
+open3d>=0.17.0
+jakteristics>=0.5.1
+shapely
+geopandas
+alphashape
+tensorboard
+tensorboardX
+scikit-learn
